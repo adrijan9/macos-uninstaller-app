@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		014B160C6F0B3EB95B7CD8A7 /* Helper/PrivilegedFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A542ED3EC37D5FAAA2721843 /* Helper/PrivilegedFiles.swift */; };
+		09F77B9AD4861C272B576CD4 /* Uninstaller/Services/Matcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E693A377AF917612D6F09FDA /* Uninstaller/Services/Matcher.swift */; };
+		12747414926C2787D7D6AE8C /* Uninstaller/Services/SafetyEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C013EDE5CFAC37462E1868A /* Uninstaller/Services/SafetyEvaluator.swift */; };
+		1561885B86C639418DAFC701 /* Uninstaller/Services/PrivilegedRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6845E7377262F969F0E3B23A /* Uninstaller/Services/PrivilegedRequest.swift */; };
+		1A6E4D0E91EF89C339180A5E /* Uninstaller/Models/TargetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F82C980EC2F71DA445E9B5 /* Uninstaller/Models/TargetApp.swift */; };
+		1A9406024102731573FA8D48 /* Uninstaller/ViewModels/AppPickerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9225A735982884CFD7ACA0F1 /* Uninstaller/ViewModels/AppPickerViewModel.swift */; };
+		1D7E3F5EE19C22DD7307DCA5 /* Uninstaller/Views/ItemDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9A57A17D877ABEE49BAC2F /* Uninstaller/Views/ItemDetailsView.swift */; };
+		2D4C74D79F3DAA9C8BADC40D /* Uninstaller/Models/FoundItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91730E1191A465831370FB72 /* Uninstaller/Models/FoundItem.swift */; };
+		2D615735348043EB386B8946 /* Helper/com.uninstallerapp.Uninstaller.Helper.plist in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5961E6B48528E9AF611864CC /* Helper/com.uninstallerapp.Uninstaller.Helper.plist */; };
+		319BA81853052FB03D38BF60 /* Uninstaller/Services/HelperAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED4E56EB783A888B26AE475 /* Uninstaller/Services/HelperAuthorization.swift */; };
+		3958954C23FFF1CB86294BFE /* Uninstaller/Services/Command.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BA1E839659F2702B021E5D4 /* Uninstaller/Services/Command.swift */; };
+		3B273654413ED42A12442607 /* Uninstaller/Services/ScanLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 215227E06E64429F317570A0 /* Uninstaller/Services/ScanLocation.swift */; };
+		3BE1CE8E81BA4BC25286F0F6 /* Uninstaller/Services/PrivilegedRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6845E7377262F969F0E3B23A /* Uninstaller/Services/PrivilegedRequest.swift */; };
+		3E040D62666DDF2E2BE7631D /* Tests/UninstallerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D57A57820CF7315FF2B4508 /* Tests/UninstallerTests.swift */; };
+		4E898DFF2E15C7CE29AAD436 /* Uninstaller/Services/LaunchItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A6AFC0E818FF1A3D8D452F /* Uninstaller/Services/LaunchItem.swift */; };
+		59F6A382504B119D893A3CF1 /* Uninstaller/Services/HelperAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED4E56EB783A888B26AE475 /* Uninstaller/Services/HelperAuthorization.swift */; };
+		5A4DCC1342AC60004F711917 /* Uninstaller/Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6D97216CE597B9C60B3D2D2 /* Uninstaller/Views/SettingsView.swift */; };
+		5FCAF21984EBA37F2A9F4277 /* Uninstaller/Services/Command.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BA1E839659F2702B021E5D4 /* Uninstaller/Services/Command.swift */; };
+		646F7191C3C1F53EEA1E6169 /* Uninstaller/Services/Remover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91220E083853B78F4F1BEC91 /* Uninstaller/Services/Remover.swift */; };
+		666523E899CB533E53FECA04 /* Uninstaller/Views/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650F2F3056B64E7F0802465E /* Uninstaller/Views/HistoryView.swift */; };
+		6E30FB44B5199588E37B307E /* Uninstaller/Services/HelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0422D367DAAA93DA8BD4F2AD /* Uninstaller/Services/HelperClient.swift */; };
+		7374F6C9535EF3965BAA1207 /* Uninstaller/Services/HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A77A5ACBF19B06A60238A7F /* Uninstaller/Services/HistoryStore.swift */; };
+		7882EF27493B270C28EB3681 /* Uninstaller/Services/ScanLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 215227E06E64429F317570A0 /* Uninstaller/Services/ScanLocation.swift */; };
+		7ADD71D72138756DCCE7DA11 /* Uninstaller/Services/Scanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04A187166D80A64E3BBDC9C /* Uninstaller/Services/Scanner.swift */; };
+		7CDFBBD8A3ED458D149A26AF /* com.uninstallerapp.Uninstaller.Helper in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5CB5C2BCDBED64E3429F68F5 /* com.uninstallerapp.Uninstaller.Helper */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		831EDF71D30399B3C3E64A86 /* Uninstaller/Views/DropZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FFE68CD37A06291470F29F /* Uninstaller/Views/DropZoneView.swift */; };
+		8EEA7DFDCCEA8E63025EFF79 /* Uninstaller/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 16C2CE75E304E5A2C7777C83 /* Uninstaller/Resources/Assets.xcassets */; };
+		913C18D15E5843CA74BA070A /* Uninstaller/ViewModels/ScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB9A7E71BECA3DE5E915F9E8 /* Uninstaller/ViewModels/ScanViewModel.swift */; };
+		91F745CE1F8C1D53E08E6A9D /* Uninstaller/Services/LaunchItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A6AFC0E818FF1A3D8D452F /* Uninstaller/Services/LaunchItem.swift */; };
+		9BB868732026DB7E2F3427AD /* Uninstaller/Views/ConfirmationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A41BC59169E04DB0B00DEBBC /* Uninstaller/Views/ConfirmationSheet.swift */; };
+		A486DD719A7086DFF6BB1F76 /* Uninstaller/Models/TargetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F82C980EC2F71DA445E9B5 /* Uninstaller/Models/TargetApp.swift */; };
+		A882D0881DDDEE665D761949 /* Uninstaller/Services/HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A77A5ACBF19B06A60238A7F /* Uninstaller/Services/HistoryStore.swift */; };
+		AC2590A72320159BE2816624 /* Uninstaller/Views/ResultsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7BB187D1E31F0DF161AA60 /* Uninstaller/Views/ResultsListView.swift */; };
+		AD6BEF7410610B228E8BE6E5 /* Uninstaller/Services/SafetyEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C013EDE5CFAC37462E1868A /* Uninstaller/Services/SafetyEvaluator.swift */; };
+		AF0E9D74A8241E9A3C57154E /* Helper/main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 721D1F3F90378B8115ECA2C5 /* Helper/main.swift */; };
+		B810ECE5467588CB14E8F647 /* Uninstaller/Views/MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 411624E0C8D153464156BC21 /* Uninstaller/Views/MainView.swift */; };
+		D5C0620C28B581C57B2B8B8F /* Uninstaller/Services/AppInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8CBE58FFD47C45DB2AD7EA9 /* Uninstaller/Services/AppInspector.swift */; };
+		D7B800CD4975DF35783FF613 /* Uninstaller/Services/Remover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91220E083853B78F4F1BEC91 /* Uninstaller/Services/Remover.swift */; };
+		DD8773496CE0AFCAB0501508 /* Uninstaller/ViewModels/UninstallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76CB006C75F6AD43FD54F85F /* Uninstaller/ViewModels/UninstallViewModel.swift */; };
+		E160CA692C4B47488A65A144 /* Uninstaller/Models/FoundItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91730E1191A465831370FB72 /* Uninstaller/Models/FoundItem.swift */; };
+		EA26D6A92B932F3693E34EDE /* Uninstaller/Services/AppInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8CBE58FFD47C45DB2AD7EA9 /* Uninstaller/Services/AppInspector.swift */; };
+		EBBDF100A17717170C30391A /* Uninstaller/Services/Matcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E693A377AF917612D6F09FDA /* Uninstaller/Services/Matcher.swift */; };
+		EFB53940A6CDC0107E3F418D /* Uninstaller/Services/PermissionsChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFF3DFBD626BF8AF27DB21B /* Uninstaller/Services/PermissionsChecker.swift */; };
+		F04B60C6EDA12BC4F482DCF2 /* Uninstaller/Views/ScanProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D608D74094505FC8D53725E /* Uninstaller/Views/ScanProgressView.swift */; };
+		F05061BB96B667610E2E4018 /* Uninstaller/Views/SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A421AE31A5BEC54280D632 /* Uninstaller/Views/SummaryView.swift */; };
+		F606B5EF10E32370384506B8 /* Uninstaller/UninstallerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51E63647C421B21DDCBC1C3 /* Uninstaller/UninstallerApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A29DC7A27A97DF7C0728B735 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6F4DA8D93E88A08220E03B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6677149114E156D1288FEF1A;
+			remoteInfo = UninstallerHelper;
+		};
+		BBB3D98E2BE7A47F66E96B68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6F4DA8D93E88A08220E03B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4265CD0574D1697836D26FFE;
+			remoteInfo = Uninstaller;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		67DDCE4780C946A452775AB5 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				2D615735348043EB386B8946 /* Helper/com.uninstallerapp.Uninstaller.Helper.plist in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D865AB0EDF79CC64370FA91 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				7CDFBBD8A3ED458D149A26AF /* com.uninstallerapp.Uninstaller.Helper in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0422D367DAAA93DA8BD4F2AD /* Uninstaller/Services/HelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/HelperClient.swift; sourceTree = SOURCE_ROOT; };
+		0A77A5ACBF19B06A60238A7F /* Uninstaller/Services/HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/HistoryStore.swift; sourceTree = SOURCE_ROOT; };
+		16C2CE75E304E5A2C7777C83 /* Uninstaller/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Uninstaller/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		215227E06E64429F317570A0 /* Uninstaller/Services/ScanLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/ScanLocation.swift; sourceTree = SOURCE_ROOT; };
+		24A421AE31A5BEC54280D632 /* Uninstaller/Views/SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/SummaryView.swift; sourceTree = SOURCE_ROOT; };
+		2B7BB187D1E31F0DF161AA60 /* Uninstaller/Views/ResultsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/ResultsListView.swift; sourceTree = SOURCE_ROOT; };
+		411624E0C8D153464156BC21 /* Uninstaller/Views/MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/MainView.swift; sourceTree = SOURCE_ROOT; };
+		5961E6B48528E9AF611864CC /* Helper/com.uninstallerapp.Uninstaller.Helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Helper/com.uninstallerapp.Uninstaller.Helper.plist; sourceTree = SOURCE_ROOT; };
+		5BA1E839659F2702B021E5D4 /* Uninstaller/Services/Command.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/Command.swift; sourceTree = SOURCE_ROOT; };
+		5C9A57A17D877ABEE49BAC2F /* Uninstaller/Views/ItemDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/ItemDetailsView.swift; sourceTree = SOURCE_ROOT; };
+		5CB5C2BCDBED64E3429F68F5 /* com.uninstallerapp.Uninstaller.Helper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = com.uninstallerapp.Uninstaller.Helper; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D608D74094505FC8D53725E /* Uninstaller/Views/ScanProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/ScanProgressView.swift; sourceTree = SOURCE_ROOT; };
+		5ED4E56EB783A888B26AE475 /* Uninstaller/Services/HelperAuthorization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/HelperAuthorization.swift; sourceTree = SOURCE_ROOT; };
+		650F2F3056B64E7F0802465E /* Uninstaller/Views/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/HistoryView.swift; sourceTree = SOURCE_ROOT; };
+		6845E7377262F969F0E3B23A /* Uninstaller/Services/PrivilegedRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/PrivilegedRequest.swift; sourceTree = SOURCE_ROOT; };
+		721D1F3F90378B8115ECA2C5 /* Helper/main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper/main.swift; sourceTree = SOURCE_ROOT; };
+		76CB006C75F6AD43FD54F85F /* Uninstaller/ViewModels/UninstallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/ViewModels/UninstallViewModel.swift; sourceTree = SOURCE_ROOT; };
+		7BFF3DFBD626BF8AF27DB21B /* Uninstaller/Services/PermissionsChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/PermissionsChecker.swift; sourceTree = SOURCE_ROOT; };
+		7D57A57820CF7315FF2B4508 /* Tests/UninstallerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UninstallerTests.swift; sourceTree = SOURCE_ROOT; };
+		811FB4B41B55144E4F94FDA5 /* Uninstaller.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Uninstaller.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C013EDE5CFAC37462E1868A /* Uninstaller/Services/SafetyEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/SafetyEvaluator.swift; sourceTree = SOURCE_ROOT; };
+		91220E083853B78F4F1BEC91 /* Uninstaller/Services/Remover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/Remover.swift; sourceTree = SOURCE_ROOT; };
+		91730E1191A465831370FB72 /* Uninstaller/Models/FoundItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Models/FoundItem.swift; sourceTree = SOURCE_ROOT; };
+		9225A735982884CFD7ACA0F1 /* Uninstaller/ViewModels/AppPickerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/ViewModels/AppPickerViewModel.swift; sourceTree = SOURCE_ROOT; };
+		A41BC59169E04DB0B00DEBBC /* Uninstaller/Views/ConfirmationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/ConfirmationSheet.swift; sourceTree = SOURCE_ROOT; };
+		A51E63647C421B21DDCBC1C3 /* Uninstaller/UninstallerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/UninstallerApp.swift; sourceTree = SOURCE_ROOT; };
+		A542ED3EC37D5FAAA2721843 /* Helper/PrivilegedFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper/PrivilegedFiles.swift; sourceTree = SOURCE_ROOT; };
+		B04A187166D80A64E3BBDC9C /* Uninstaller/Services/Scanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/Scanner.swift; sourceTree = SOURCE_ROOT; };
+		CB9A7E71BECA3DE5E915F9E8 /* Uninstaller/ViewModels/ScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/ViewModels/ScanViewModel.swift; sourceTree = SOURCE_ROOT; };
+		D5F82C980EC2F71DA445E9B5 /* Uninstaller/Models/TargetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Models/TargetApp.swift; sourceTree = SOURCE_ROOT; };
+		D8CBE58FFD47C45DB2AD7EA9 /* Uninstaller/Services/AppInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/AppInspector.swift; sourceTree = SOURCE_ROOT; };
+		E693A377AF917612D6F09FDA /* Uninstaller/Services/Matcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/Matcher.swift; sourceTree = SOURCE_ROOT; };
+		E6D97216CE597B9C60B3D2D2 /* Uninstaller/Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		E6FFE68CD37A06291470F29F /* Uninstaller/Views/DropZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Views/DropZoneView.swift; sourceTree = SOURCE_ROOT; };
+		E9A6AFC0E818FF1A3D8D452F /* Uninstaller/Services/LaunchItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uninstaller/Services/LaunchItem.swift; sourceTree = SOURCE_ROOT; };
+		ECE708EC807A9A9D8E8361CD /* UninstallerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = UninstallerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		179F2225059AAC9EC2BB31FD /* Main group */ = {
+			isa = PBXGroup;
+			children = (
+				DA021D8E37AA6CF02ACE665F /* App files */,
+				DC0040192510938F72FB4F23 /* Helper files */,
+				F5C7B1F5BBF0436C5950AFF8 /* Tests files */,
+				FE0A091FDBFB3E9C31B7A1BD /* Products */,
+			);
+			name = "Main group";
+			sourceTree = "<group>";
+		};
+		24BE61285E096FA817D4CDB0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A41BC59169E04DB0B00DEBBC /* Uninstaller/Views/ConfirmationSheet.swift */,
+				E6FFE68CD37A06291470F29F /* Uninstaller/Views/DropZoneView.swift */,
+				650F2F3056B64E7F0802465E /* Uninstaller/Views/HistoryView.swift */,
+				5C9A57A17D877ABEE49BAC2F /* Uninstaller/Views/ItemDetailsView.swift */,
+				411624E0C8D153464156BC21 /* Uninstaller/Views/MainView.swift */,
+				2B7BB187D1E31F0DF161AA60 /* Uninstaller/Views/ResultsListView.swift */,
+				5D608D74094505FC8D53725E /* Uninstaller/Views/ScanProgressView.swift */,
+				E6D97216CE597B9C60B3D2D2 /* Uninstaller/Views/SettingsView.swift */,
+				24A421AE31A5BEC54280D632 /* Uninstaller/Views/SummaryView.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		5CBD584046863BC7B753E57E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D8CBE58FFD47C45DB2AD7EA9 /* Uninstaller/Services/AppInspector.swift */,
+				5BA1E839659F2702B021E5D4 /* Uninstaller/Services/Command.swift */,
+				5ED4E56EB783A888B26AE475 /* Uninstaller/Services/HelperAuthorization.swift */,
+				0422D367DAAA93DA8BD4F2AD /* Uninstaller/Services/HelperClient.swift */,
+				0A77A5ACBF19B06A60238A7F /* Uninstaller/Services/HistoryStore.swift */,
+				E9A6AFC0E818FF1A3D8D452F /* Uninstaller/Services/LaunchItem.swift */,
+				E693A377AF917612D6F09FDA /* Uninstaller/Services/Matcher.swift */,
+				7BFF3DFBD626BF8AF27DB21B /* Uninstaller/Services/PermissionsChecker.swift */,
+				6845E7377262F969F0E3B23A /* Uninstaller/Services/PrivilegedRequest.swift */,
+				91220E083853B78F4F1BEC91 /* Uninstaller/Services/Remover.swift */,
+				8C013EDE5CFAC37462E1868A /* Uninstaller/Services/SafetyEvaluator.swift */,
+				215227E06E64429F317570A0 /* Uninstaller/Services/ScanLocation.swift */,
+				B04A187166D80A64E3BBDC9C /* Uninstaller/Services/Scanner.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		87DF60DE337FB58864343E39 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				16C2CE75E304E5A2C7777C83 /* Uninstaller/Resources/Assets.xcassets */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		DA021D8E37AA6CF02ACE665F /* App files */ = {
+			isa = PBXGroup;
+			children = (
+				A51E63647C421B21DDCBC1C3 /* Uninstaller/UninstallerApp.swift */,
+				F3798F81C7B6FECAD2CBFEC7 /* Models */,
+				5CBD584046863BC7B753E57E /* Services */,
+				F4E0CF02F80F307E5C05980D /* ViewModels */,
+				24BE61285E096FA817D4CDB0 /* Views */,
+				87DF60DE337FB58864343E39 /* Resources */,
+			);
+			name = "App files";
+			sourceTree = "<group>";
+		};
+		DC0040192510938F72FB4F23 /* Helper files */ = {
+			isa = PBXGroup;
+			children = (
+				A542ED3EC37D5FAAA2721843 /* Helper/PrivilegedFiles.swift */,
+				721D1F3F90378B8115ECA2C5 /* Helper/main.swift */,
+				5961E6B48528E9AF611864CC /* Helper/com.uninstallerapp.Uninstaller.Helper.plist */,
+			);
+			name = "Helper files";
+			sourceTree = "<group>";
+		};
+		F3798F81C7B6FECAD2CBFEC7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				91730E1191A465831370FB72 /* Uninstaller/Models/FoundItem.swift */,
+				D5F82C980EC2F71DA445E9B5 /* Uninstaller/Models/TargetApp.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		F4E0CF02F80F307E5C05980D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9225A735982884CFD7ACA0F1 /* Uninstaller/ViewModels/AppPickerViewModel.swift */,
+				CB9A7E71BECA3DE5E915F9E8 /* Uninstaller/ViewModels/ScanViewModel.swift */,
+				76CB006C75F6AD43FD54F85F /* Uninstaller/ViewModels/UninstallViewModel.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
+		F5C7B1F5BBF0436C5950AFF8 /* Tests files */ = {
+			isa = PBXGroup;
+			children = (
+				7D57A57820CF7315FF2B4508 /* Tests/UninstallerTests.swift */,
+			);
+			name = "Tests files";
+			sourceTree = "<group>";
+		};
+		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				811FB4B41B55144E4F94FDA5 /* Uninstaller.app */,
+				5CB5C2BCDBED64E3429F68F5 /* com.uninstallerapp.Uninstaller.Helper */,
+				ECE708EC807A9A9D8E8361CD /* UninstallerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3EF268D9E3ED35AE342A8107 /* UninstallerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC3E9BAB2E59BE6806441C6E /* Build configuration list for PBXNativeTarget "UninstallerTests" */;
+			buildPhases = (
+				AF5EC3B5654F404D539C8BF7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				34B96AD0C4F37042C771C74B /* PBXTargetDependency */,
+			);
+			name = UninstallerTests;
+			productName = UninstallerTests;
+			productReference = ECE708EC807A9A9D8E8361CD /* UninstallerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4265CD0574D1697836D26FFE /* Uninstaller */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57EB91B8E17CCCB788B9B8D8 /* Build configuration list for PBXNativeTarget "Uninstaller" */;
+			buildPhases = (
+				168017323B2122379789DCFF /* Sources */,
+				8B3CF8E87C9099180E5CF488 /* Resources */,
+				7D865AB0EDF79CC64370FA91 /* CopyFiles */,
+				67DDCE4780C946A452775AB5 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B049E2DEF86467382FAD9D5A /* PBXTargetDependency */,
+			);
+			name = Uninstaller;
+			productName = Uninstaller;
+			productReference = 811FB4B41B55144E4F94FDA5 /* Uninstaller.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6677149114E156D1288FEF1A /* UninstallerHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A4F332C96643E2D885DD3AB /* Build configuration list for PBXNativeTarget "UninstallerHelper" */;
+			buildPhases = (
+				3B843E9D0E7C70A6404C1D0B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UninstallerHelper;
+			productName = UninstallerHelper;
+			productReference = 5CB5C2BCDBED64E3429F68F5 /* com.uninstallerapp.Uninstaller.Helper */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6F4DA8D93E88A08220E03B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = AB271FF98378FD9A7626F0E2 /* Build configuration list for PBXProject "Uninstaller" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 179F2225059AAC9EC2BB31FD /* Main group */;
+			productRefGroup = FE0A091FDBFB3E9C31B7A1BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4265CD0574D1697836D26FFE /* Uninstaller */,
+				6677149114E156D1288FEF1A /* UninstallerHelper */,
+				3EF268D9E3ED35AE342A8107 /* UninstallerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8B3CF8E87C9099180E5CF488 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EEA7DFDCCEA8E63025EFF79 /* Uninstaller/Resources/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		168017323B2122379789DCFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E160CA692C4B47488A65A144 /* Uninstaller/Models/FoundItem.swift in Sources */,
+				1A6E4D0E91EF89C339180A5E /* Uninstaller/Models/TargetApp.swift in Sources */,
+				D5C0620C28B581C57B2B8B8F /* Uninstaller/Services/AppInspector.swift in Sources */,
+				5FCAF21984EBA37F2A9F4277 /* Uninstaller/Services/Command.swift in Sources */,
+				59F6A382504B119D893A3CF1 /* Uninstaller/Services/HelperAuthorization.swift in Sources */,
+				6E30FB44B5199588E37B307E /* Uninstaller/Services/HelperClient.swift in Sources */,
+				A882D0881DDDEE665D761949 /* Uninstaller/Services/HistoryStore.swift in Sources */,
+				4E898DFF2E15C7CE29AAD436 /* Uninstaller/Services/LaunchItem.swift in Sources */,
+				EBBDF100A17717170C30391A /* Uninstaller/Services/Matcher.swift in Sources */,
+				EFB53940A6CDC0107E3F418D /* Uninstaller/Services/PermissionsChecker.swift in Sources */,
+				1561885B86C639418DAFC701 /* Uninstaller/Services/PrivilegedRequest.swift in Sources */,
+				646F7191C3C1F53EEA1E6169 /* Uninstaller/Services/Remover.swift in Sources */,
+				12747414926C2787D7D6AE8C /* Uninstaller/Services/SafetyEvaluator.swift in Sources */,
+				3B273654413ED42A12442607 /* Uninstaller/Services/ScanLocation.swift in Sources */,
+				7ADD71D72138756DCCE7DA11 /* Uninstaller/Services/Scanner.swift in Sources */,
+				F606B5EF10E32370384506B8 /* Uninstaller/UninstallerApp.swift in Sources */,
+				1A9406024102731573FA8D48 /* Uninstaller/ViewModels/AppPickerViewModel.swift in Sources */,
+				913C18D15E5843CA74BA070A /* Uninstaller/ViewModels/ScanViewModel.swift in Sources */,
+				DD8773496CE0AFCAB0501508 /* Uninstaller/ViewModels/UninstallViewModel.swift in Sources */,
+				9BB868732026DB7E2F3427AD /* Uninstaller/Views/ConfirmationSheet.swift in Sources */,
+				831EDF71D30399B3C3E64A86 /* Uninstaller/Views/DropZoneView.swift in Sources */,
+				666523E899CB533E53FECA04 /* Uninstaller/Views/HistoryView.swift in Sources */,
+				1D7E3F5EE19C22DD7307DCA5 /* Uninstaller/Views/ItemDetailsView.swift in Sources */,
+				B810ECE5467588CB14E8F647 /* Uninstaller/Views/MainView.swift in Sources */,
+				AC2590A72320159BE2816624 /* Uninstaller/Views/ResultsListView.swift in Sources */,
+				F04B60C6EDA12BC4F482DCF2 /* Uninstaller/Views/ScanProgressView.swift in Sources */,
+				5A4DCC1342AC60004F711917 /* Uninstaller/Views/SettingsView.swift in Sources */,
+				F05061BB96B667610E2E4018 /* Uninstaller/Views/SummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B843E9D0E7C70A6404C1D0B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				014B160C6F0B3EB95B7CD8A7 /* Helper/PrivilegedFiles.swift in Sources */,
+				AF0E9D74A8241E9A3C57154E /* Helper/main.swift in Sources */,
+				A486DD719A7086DFF6BB1F76 /* Uninstaller/Models/TargetApp.swift in Sources */,
+				2D4C74D79F3DAA9C8BADC40D /* Uninstaller/Models/FoundItem.swift in Sources */,
+				EA26D6A92B932F3693E34EDE /* Uninstaller/Services/AppInspector.swift in Sources */,
+				AD6BEF7410610B228E8BE6E5 /* Uninstaller/Services/SafetyEvaluator.swift in Sources */,
+				7882EF27493B270C28EB3681 /* Uninstaller/Services/ScanLocation.swift in Sources */,
+				09F77B9AD4861C272B576CD4 /* Uninstaller/Services/Matcher.swift in Sources */,
+				D7B800CD4975DF35783FF613 /* Uninstaller/Services/Remover.swift in Sources */,
+				3958954C23FFF1CB86294BFE /* Uninstaller/Services/Command.swift in Sources */,
+				91F745CE1F8C1D53E08E6A9D /* Uninstaller/Services/LaunchItem.swift in Sources */,
+				3BE1CE8E81BA4BC25286F0F6 /* Uninstaller/Services/PrivilegedRequest.swift in Sources */,
+				7374F6C9535EF3965BAA1207 /* Uninstaller/Services/HistoryStore.swift in Sources */,
+				319BA81853052FB03D38BF60 /* Uninstaller/Services/HelperAuthorization.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF5EC3B5654F404D539C8BF7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E040D62666DDF2E2BE7631D /* Tests/UninstallerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34B96AD0C4F37042C771C74B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4265CD0574D1697836D26FFE /* Uninstaller */;
+			targetProxy = BBB3D98E2BE7A47F66E96B68 /* PBXContainerItemProxy */;
+		};
+		B049E2DEF86467382FAD9D5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6677149114E156D1288FEF1A /* UninstallerHelper */;
+			targetProxy = A29DC7A27A97DF7C0728B735 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		24B7DFA423B1C8A2130AE03E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		40609A412964FFB79DAE9C3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5FE44C1D4108931802BC082F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller;
+				PRODUCT_NAME = Uninstaller;
+			};
+			name = Debug;
+		};
+		6A856CFB388488E7C761769A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller.Helper;
+				PRODUCT_NAME = com.uninstallerapp.Uninstaller.Helper;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		9FA216397B46564D111A420A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller.Tests;
+				PRODUCT_NAME = UninstallerTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Uninstaller.app/Contents/MacOS/Uninstaller";
+			};
+			name = Debug;
+		};
+		A4C78FF6B4C0EBF856C18D76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller.Helper;
+				PRODUCT_NAME = com.uninstallerapp.Uninstaller.Helper;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A8C4CABD5DA2B1F3DAB7CD6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller;
+				PRODUCT_NAME = Uninstaller;
+			};
+			name = Release;
+		};
+		C431EAB7FC7A652B4CD935FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uninstallerapp.Uninstaller.Tests;
+				PRODUCT_NAME = UninstallerTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Uninstaller.app/Contents/MacOS/Uninstaller";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A4F332C96643E2D885DD3AB /* Build configuration list for PBXNativeTarget "UninstallerHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A856CFB388488E7C761769A /* Debug */,
+				A4C78FF6B4C0EBF856C18D76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57EB91B8E17CCCB788B9B8D8 /* Build configuration list for PBXNativeTarget "Uninstaller" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5FE44C1D4108931802BC082F /* Debug */,
+				A8C4CABD5DA2B1F3DAB7CD6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB271FF98378FD9A7626F0E2 /* Build configuration list for PBXProject "Uninstaller" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40609A412964FFB79DAE9C3A /* Debug */,
+				24B7DFA423B1C8A2130AE03E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC3E9BAB2E59BE6806441C6E /* Build configuration list for PBXNativeTarget "UninstallerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FA216397B46564D111A420A /* Debug */,
+				C431EAB7FC7A652B4CD935FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F6F4DA8D93E88A08220E03B7 /* Project object */;
+}
